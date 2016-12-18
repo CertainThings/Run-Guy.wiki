@@ -1,0 +1,3 @@
+Hey, this is the initial prototyping sort of area, I'm going to try to lay this out as the game's design document. 
+
+This is the continuation of my wall-running project. Though it needs a title, it is a similarly level-based platformer, the goal being to complete a level in the fastest time. There are several characters, each with their own set of levels tailored to their movement abilities. You can also play any level with any character in the free mode. Your previous best times are recorded, ideally with global leaderboard support.
